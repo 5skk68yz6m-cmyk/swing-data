@@ -2,15 +2,16 @@
 import os, time
 import pandas as pd
 import yfinance as yf
-from symbols import SYMBOLS
+from symbols import SYMBOLS, EXTRA
 
 os.makedirs("data", exist_ok=True)
 failed = []
-for s in SYMBOLS:
+JOBS = [(s, s) for s in SYMBOLS] + list(EXTRA.items())
+for s, tk in JOBS:
     df = None
     for attempt in range(4):
         try:
-            df = yf.download(s, start="2019-01-01", interval="1d", auto_adjust=False,
+            df = yf.download(tk, start="2019-01-01", interval="1d", auto_adjust=False,
                              actions=False, progress=False, threads=False)
             if df is not None and len(df) > 200:
                 break
