@@ -1,18 +1,10 @@
 {
- "last_close_date": "2026-12-04",
- "fresh_signals_fit": [
-  {
-   "sym": "PG",
-   "close": 175.88,
-   "stop_dist": 8.79,
-   "target_dist": 35.18,
-   "ret126": 20.0
-  }
- ],
+ "last_close_date": "2026-12-07",
+ "fresh_signals_fit": [],
  "fresh_signals_no_slot": [
-  "MCD"
+  "MA"
  ],
- "free_slots": 1,
+ "free_slots": 0,
  "holdings": [
   {
    "sym": "V",
@@ -20,9 +12,9 @@
    "entry": 399.52,
    "stop": 379.54,
    "target": 479.42,
-   "last_close": 430.97,
-   "pl_pct": 7.9,
-   "bars_held": 33
+   "last_close": 433.56,
+   "pl_pct": 8.5,
+   "bars_held": 34
   },
   {
    "sym": "LLY",
@@ -30,9 +22,9 @@
    "entry": 1304.15,
    "stop": 1238.94,
    "target": 1564.98,
-   "last_close": 1424.0699,
-   "pl_pct": 9.2,
-   "bars_held": 29
+   "last_close": 1428.54,
+   "pl_pct": 9.5,
+   "bars_held": 30
   },
   {
    "sym": "DIS",
@@ -40,9 +32,9 @@
    "entry": 116.3,
    "stop": 110.48,
    "target": 139.56,
-   "last_close": 130.03,
-   "pl_pct": 11.8,
-   "bars_held": 21
+   "last_close": 132.94,
+   "pl_pct": 14.3,
+   "bars_held": 22
   },
   {
    "sym": "WMT",
@@ -50,35 +42,39 @@
    "entry": 129.94,
    "stop": 123.44,
    "target": 155.93,
-   "last_close": 126.76,
-   "pl_pct": -2.4,
-   "bars_held": 7
+   "last_close": 125.72,
+   "pl_pct": -3.2,
+   "bars_held": 8
+  },
+  {
+   "sym": "PG",
+   "entry_date": "2026-12-07",
+   "entry": 177.83,
+   "stop": 168.94,
+   "target": 213.4,
+   "last_close": 176.77,
+   "pl_pct": -0.6,
+   "bars_held": 0
   }
  ],
  "near_trigger": [
   {
-   "sym": "MA",
-   "close": 668.06,
-   "hh100": 672.68,
-   "gap_pct": -0.69
+   "sym": "MCD",
+   "close": 284.07,
+   "hh100": 284.64,
+   "gap_pct": -0.2
   },
   {
    "sym": "COST",
-   "close": 1105.04,
+   "close": 1096.73,
    "hh100": 1113.74,
-   "gap_pct": -0.78
-  },
-  {
-   "sym": "HD",
-   "close": 356.79,
-   "hh100": 362.15,
-   "gap_pct": -1.48
+   "gap_pct": -1.53
   }
  ],
  "backtest": {
   "trades": 261,
   "win_rate_pct": 27.6,
-  "equity_multiple": 2.07
+  "equity_multiple": 2.08
  },
  "recent_exits": [
   {
