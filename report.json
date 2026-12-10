@@ -1,5 +1,5 @@
 {
- "last_close_date": "2026-12-09",
+ "last_close_date": "2026-12-10",
  "fresh_signals_fit": [],
  "fresh_signals_no_slot": [],
  "free_slots": 0,
@@ -10,9 +10,9 @@
    "entry": 399.52,
    "stop": 379.54,
    "target": 479.42,
-   "last_close": 439.72,
-   "pl_pct": 10.1,
-   "bars_held": 36
+   "last_close": 430.51,
+   "pl_pct": 7.8,
+   "bars_held": 37
   },
   {
    "sym": "LLY",
@@ -20,9 +20,9 @@
    "entry": 1304.15,
    "stop": 1238.94,
    "target": 1564.98,
-   "last_close": 1407.6899,
-   "pl_pct": 7.9,
-   "bars_held": 32
+   "last_close": 1369.98,
+   "pl_pct": 5.0,
+   "bars_held": 33
   },
   {
    "sym": "DIS",
@@ -30,9 +30,9 @@
    "entry": 116.3,
    "stop": 110.48,
    "target": 139.56,
-   "last_close": 133.17,
-   "pl_pct": 14.5,
-   "bars_held": 24
+   "last_close": 132.41,
+   "pl_pct": 13.9,
+   "bars_held": 25
   },
   {
    "sym": "WMT",
@@ -40,9 +40,9 @@
    "entry": 129.94,
    "stop": 123.44,
    "target": 155.93,
-   "last_close": 126.22,
-   "pl_pct": -2.9,
-   "bars_held": 10
+   "last_close": 124.62,
+   "pl_pct": -4.1,
+   "bars_held": 11
   },
   {
    "sym": "PG",
@@ -50,35 +50,23 @@
    "entry": 177.83,
    "stop": 168.94,
    "target": 213.4,
-   "last_close": 176.53,
-   "pl_pct": -0.7,
-   "bars_held": 2
+   "last_close": 173.73,
+   "pl_pct": -2.3,
+   "bars_held": 3
   }
  ],
  "near_trigger": [
   {
-   "sym": "MA",
-   "close": 676.7,
-   "hh100": 677.43,
-   "gap_pct": -0.11
-  },
-  {
    "sym": "MCD",
-   "close": 282.3,
+   "close": 283.32,
    "hh100": 284.64,
-   "gap_pct": -0.82
-  },
-  {
-   "sym": "AAPL",
-   "close": 352.27,
-   "hh100": 358.54,
-   "gap_pct": -1.75
+   "gap_pct": -0.46
   }
  ],
  "backtest": {
   "trades": 261,
   "win_rate_pct": 27.6,
-  "equity_multiple": 2.08
+  "equity_multiple": 2.05
  },
  "recent_exits": [
   {
