@@ -1,5 +1,5 @@
 {
- "last_close_date": "2026-12-15",
+ "last_close_date": "2026-12-16",
  "fresh_signals_fit": [],
  "fresh_signals_no_slot": [],
  "free_slots": 0,
@@ -10,9 +10,9 @@
    "entry": 399.52,
    "stop": 379.54,
    "target": 479.42,
-   "last_close": 417.06,
-   "pl_pct": 4.4,
-   "bars_held": 40
+   "last_close": 418.96,
+   "pl_pct": 4.9,
+   "bars_held": 41
   },
   {
    "sym": "LLY",
@@ -20,9 +20,9 @@
    "entry": 1304.15,
    "stop": 1238.94,
    "target": 1564.98,
-   "last_close": 1347.48,
-   "pl_pct": 3.3,
-   "bars_held": 36
+   "last_close": 1331.11,
+   "pl_pct": 2.1,
+   "bars_held": 37
   },
   {
    "sym": "DIS",
@@ -30,9 +30,9 @@
    "entry": 116.3,
    "stop": 110.48,
    "target": 139.56,
-   "last_close": 129.72,
-   "pl_pct": 11.5,
-   "bars_held": 28
+   "last_close": 126.24,
+   "pl_pct": 8.5,
+   "bars_held": 29
   },
   {
    "sym": "PG",
@@ -40,9 +40,9 @@
    "entry": 177.83,
    "stop": 168.94,
    "target": 213.4,
-   "last_close": 171.84,
-   "pl_pct": -3.4,
-   "bars_held": 6
+   "last_close": 172.78,
+   "pl_pct": -2.8,
+   "bars_held": 7
   },
   {
    "sym": "MCD",
@@ -50,16 +50,16 @@
    "entry": 288.12,
    "stop": 273.71,
    "target": 345.74,
-   "last_close": 282.71,
-   "pl_pct": -1.9,
-   "bars_held": 0
+   "last_close": 279.0,
+   "pl_pct": -3.2,
+   "bars_held": 1
   }
  ],
  "near_trigger": [],
  "backtest": {
   "trades": 262,
   "win_rate_pct": 27.5,
-  "equity_multiple": 2.0
+  "equity_multiple": 1.98
  },
  "recent_exits": [
   {
