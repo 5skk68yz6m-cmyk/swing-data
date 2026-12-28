@@ -1,10 +1,7 @@
 {
- "last_close_date": "2026-12-24",
+ "last_close_date": "2026-12-28",
  "fresh_signals_fit": [],
- "fresh_signals_no_slot": [
-  "MA",
-  "CSCO"
- ],
+ "fresh_signals_no_slot": [],
  "free_slots": 0,
  "holdings": [
   {
@@ -13,9 +10,9 @@
    "entry": 399.52,
    "stop": 379.54,
    "target": 479.42,
-   "last_close": 447.41,
-   "pl_pct": 12.0,
-   "bars_held": 47
+   "last_close": 447.08,
+   "pl_pct": 11.9,
+   "bars_held": 48
   },
   {
    "sym": "LLY",
@@ -23,9 +20,9 @@
    "entry": 1304.15,
    "stop": 1238.94,
    "target": 1564.98,
-   "last_close": 1349.8101,
-   "pl_pct": 3.5,
-   "bars_held": 43
+   "last_close": 1346.24,
+   "pl_pct": 3.2,
+   "bars_held": 44
   },
   {
    "sym": "DIS",
@@ -33,9 +30,9 @@
    "entry": 116.3,
    "stop": 110.48,
    "target": 139.56,
-   "last_close": 136.27,
-   "pl_pct": 17.2,
-   "bars_held": 35
+   "last_close": 135.3,
+   "pl_pct": 16.3,
+   "bars_held": 36
   },
   {
    "sym": "PG",
@@ -43,9 +40,9 @@
    "entry": 177.83,
    "stop": 168.94,
    "target": 213.4,
-   "last_close": 176.49,
-   "pl_pct": -0.8,
-   "bars_held": 13
+   "last_close": 175.35,
+   "pl_pct": -1.4,
+   "bars_held": 14
   },
   {
    "sym": "MCD",
@@ -53,29 +50,41 @@
    "entry": 288.12,
    "stop": 273.71,
    "target": 345.74,
-   "last_close": 287.03,
-   "pl_pct": -0.4,
-   "bars_held": 7
+   "last_close": 287.81,
+   "pl_pct": -0.1,
+   "bars_held": 8
   }
  ],
  "near_trigger": [
   {
+   "sym": "MA",
+   "close": 682.01,
+   "hh100": 685.49,
+   "gap_pct": -0.51
+  },
+  {
+   "sym": "CSCO",
+   "close": 132.2,
+   "hh100": 133.23,
+   "gap_pct": -0.77
+  },
+  {
    "sym": "PLTR",
-   "close": 208.16,
+   "close": 206.82,
    "hh100": 209.05,
-   "gap_pct": -0.43
+   "gap_pct": -1.07
   },
   {
    "sym": "AMZN",
-   "close": 274.21,
+   "close": 274.04,
    "hh100": 278.09,
-   "gap_pct": -1.4
+   "gap_pct": -1.46
   }
  ],
  "backtest": {
   "trades": 262,
   "win_rate_pct": 27.5,
-  "equity_multiple": 2.07
+  "equity_multiple": 2.06
  },
  "recent_exits": [
   {
