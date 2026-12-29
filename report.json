@@ -1,7 +1,9 @@
 {
- "last_close_date": "2026-12-28",
+ "last_close_date": "2026-12-29",
  "fresh_signals_fit": [],
- "fresh_signals_no_slot": [],
+ "fresh_signals_no_slot": [
+  "CSCO"
+ ],
  "free_slots": 0,
  "holdings": [
   {
@@ -10,9 +12,9 @@
    "entry": 399.52,
    "stop": 379.54,
    "target": 479.42,
-   "last_close": 447.08,
+   "last_close": 446.89,
    "pl_pct": 11.9,
-   "bars_held": 48
+   "bars_held": 49
   },
   {
    "sym": "LLY",
@@ -20,9 +22,9 @@
    "entry": 1304.15,
    "stop": 1238.94,
    "target": 1564.98,
-   "last_close": 1346.24,
-   "pl_pct": 3.2,
-   "bars_held": 44
+   "last_close": 1350.39,
+   "pl_pct": 3.5,
+   "bars_held": 45
   },
   {
    "sym": "DIS",
@@ -30,9 +32,9 @@
    "entry": 116.3,
    "stop": 110.48,
    "target": 139.56,
-   "last_close": 135.3,
-   "pl_pct": 16.3,
-   "bars_held": 36
+   "last_close": 135.5,
+   "pl_pct": 16.5,
+   "bars_held": 37
   },
   {
    "sym": "PG",
@@ -40,9 +42,9 @@
    "entry": 177.83,
    "stop": 168.94,
    "target": 213.4,
-   "last_close": 175.35,
+   "last_close": 175.31,
    "pl_pct": -1.4,
-   "bars_held": 14
+   "bars_held": 15
   },
   {
    "sym": "MCD",
@@ -50,41 +52,35 @@
    "entry": 288.12,
    "stop": 273.71,
    "target": 345.74,
-   "last_close": 287.81,
-   "pl_pct": -0.1,
-   "bars_held": 8
+   "last_close": 290.14,
+   "pl_pct": 0.7,
+   "bars_held": 9
   }
  ],
  "near_trigger": [
   {
-   "sym": "MA",
-   "close": 682.01,
-   "hh100": 685.49,
-   "gap_pct": -0.51
-  },
-  {
-   "sym": "CSCO",
-   "close": 132.2,
-   "hh100": 133.23,
-   "gap_pct": -0.77
-  },
-  {
    "sym": "PLTR",
-   "close": 206.82,
+   "close": 208.53,
    "hh100": 209.05,
-   "gap_pct": -1.07
+   "gap_pct": -0.25
+  },
+  {
+   "sym": "MA",
+   "close": 683.18,
+   "hh100": 685.49,
+   "gap_pct": -0.34
   },
   {
    "sym": "AMZN",
-   "close": 274.04,
+   "close": 273.99,
    "hh100": 278.09,
-   "gap_pct": -1.46
+   "gap_pct": -1.47
   }
  ],
  "backtest": {
   "trades": 262,
   "win_rate_pct": 27.5,
-  "equity_multiple": 2.06
+  "equity_multiple": 2.07
  },
  "recent_exits": [
   {
