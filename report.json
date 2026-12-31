@@ -1,10 +1,7 @@
 {
- "last_close_date": "2026-12-30",
+ "last_close_date": "2026-12-31",
  "fresh_signals_fit": [],
- "fresh_signals_no_slot": [
-  "PLTR",
-  "CSCO"
- ],
+ "fresh_signals_no_slot": [],
  "free_slots": 0,
  "holdings": [
   {
@@ -13,9 +10,9 @@
    "entry": 399.52,
    "stop": 379.54,
    "target": 479.42,
-   "last_close": 443.11,
-   "pl_pct": 10.9,
-   "bars_held": 50
+   "last_close": 434.24,
+   "pl_pct": 8.7,
+   "bars_held": 51
   },
   {
    "sym": "LLY",
@@ -23,9 +20,9 @@
    "entry": 1304.15,
    "stop": 1238.94,
    "target": 1564.98,
-   "last_close": 1339.25,
-   "pl_pct": 2.7,
-   "bars_held": 46
+   "last_close": 1326.73,
+   "pl_pct": 1.7,
+   "bars_held": 47
   },
   {
    "sym": "DIS",
@@ -33,9 +30,9 @@
    "entry": 116.3,
    "stop": 110.48,
    "target": 139.56,
-   "last_close": 134.86,
-   "pl_pct": 16.0,
-   "bars_held": 38
+   "last_close": 133.12,
+   "pl_pct": 14.5,
+   "bars_held": 39
   },
   {
    "sym": "PG",
@@ -43,9 +40,9 @@
    "entry": 177.83,
    "stop": 168.94,
    "target": 213.4,
-   "last_close": 173.85,
-   "pl_pct": -2.2,
-   "bars_held": 16
+   "last_close": 172.63,
+   "pl_pct": -2.9,
+   "bars_held": 17
   },
   {
    "sym": "MCD",
@@ -53,23 +50,29 @@
    "entry": 288.12,
    "stop": 273.71,
    "target": 345.74,
-   "last_close": 288.72,
-   "pl_pct": 0.2,
-   "bars_held": 10
+   "last_close": 288.55,
+   "pl_pct": 0.1,
+   "bars_held": 11
   }
  ],
  "near_trigger": [
   {
-   "sym": "MA",
-   "close": 676.52,
-   "hh100": 685.49,
-   "gap_pct": -1.31
+   "sym": "PLTR",
+   "close": 210.54,
+   "hh100": 212.92,
+   "gap_pct": -1.12
+  },
+  {
+   "sym": "AMZN",
+   "close": 270.02,
+   "hh100": 274.21,
+   "gap_pct": -1.53
   }
  ],
  "backtest": {
   "trades": 262,
   "win_rate_pct": 27.5,
-  "equity_multiple": 2.05
+  "equity_multiple": 2.03
  },
  "recent_exits": [
   {
